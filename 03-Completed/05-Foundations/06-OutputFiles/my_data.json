@@ -1,0 +1,22 @@
+[
+  {
+    "Subject":"Python",
+    "Hours":4,
+    "Score":95
+  },
+  {
+    "Subject":"C++",
+    "Hours":3,
+    "Score":90
+  },
+  {
+    "Subject":"Physics",
+    "Hours":2,
+    "Score":93
+  },
+  {
+    "Subject":"Art",
+    "Hours":3,
+    "Score":92
+  }
+]

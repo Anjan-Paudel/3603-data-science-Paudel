@@ -1,0 +1,9 @@
+{
+  "name": "Programming for Data Science",
+  "credits": 3,
+  "topics": [
+    "Python",
+    "NumPy",
+    "Pandas"
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "Subject":"Python",
+    "Score":95
+  },
+  {
+    "Subject":"Math",
+    "Score":90
+  },
+  {
+    "Subject":"Geology",
+    "Score":85
+  },
+  {
+    "Subject":"Art",
+    "Score":92
+  }
+]
