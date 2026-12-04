@@ -1,0 +1,14 @@
+column,meaning,kind,scale,dtype,missing,distinct
+#,Pokemon identification number,identifier,nominal,int64,0,721
+Name,Pokemon name,qualitative,nominal,str,0,800
+Type 1,Primary Pokemon type,qualitative,nominal,str,0,18
+Type 2,Secondary Pokemon type,qualitative,nominal,str,386,18
+Total,Total base stats,quantitative,ratio,int64,0,200
+HP,Health points,quantitative,ratio,int64,0,94
+Attack,Attack strength,quantitative,ratio,int64,0,111
+Defense,Defense strength,quantitative,ratio,int64,0,103
+Sp. Atk,Special attack strength,quantitative,ratio,int64,0,105
+Sp. Def,Special defense strength,quantitative,ratio,int64,0,92
+Speed,Speed points,quantitative,ratio,int64,0,108
+Generation,Pokemon generation,qualitative,ordinal,int64,0,6
+Legendary,Whether Pokemon is legendary,qualitative,nominal,bool,0,2
